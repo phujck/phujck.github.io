@@ -581,7 +581,7 @@
     mount(el) {
       el.classList.add('cq-why');
       el.innerHTML = '<p>The nesting is taken from <a href="/eigenengine/cost-of-complexity/"><i>The Cost of Complexity</i></a>, where a register holds distinctions at one level and is itself selected by a distinction at the next. An envelope is a register of this kind, so that the same picture repeats at every depth. Reaching a piece costs the choice of its envelope together with the choice made inside it, and the paper prices both.</p>' +
-        '<p>If every question arranges the pieces differently, then no single tree is the right one to search. This is the problem that <a href="/eigenengine/query-diffusion/">query diffusion</a> addresses. How deep the nesting can usefully go is a separate matter, and the subject of <a href="/assets/docs/the-phases-of-hierarchy.pdf?v=fb917942"><i>The Phases of Hierarchy</i></a>.</p>' +
+        '<p>If every question arranges the pieces differently, then no single tree is the right one to search. This is the problem that <a href="/eigenengine/query-diffusion/">query diffusion</a> addresses. How deep the nesting can usefully go is a separate matter, and the subject of <a href="/assets/docs/the-phases-of-hierarchy.pdf?v=298a7f1b"><i>The Phases of Hierarchy</i></a>.</p>' +
         '<p class="cq-note"><i>The Cost of Complexity</i> and <i>The Phases of Hierarchy</i> are pre-pre-prints, early examples of work done in EigenEngine.</p>';
     },
   }];
