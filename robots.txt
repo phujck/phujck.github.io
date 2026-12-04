@@ -12,5 +12,7 @@ Disallow: /eigenengine/
 Disallow: /talks/optical-twinning-trees/
 Disallow: /demo/
 Allow: /
+Disallow: /assets/unlisted/
+Disallow: /unlisted/
 
 Sitemap: https://gmccaul.co.uk/sitemap.xml
